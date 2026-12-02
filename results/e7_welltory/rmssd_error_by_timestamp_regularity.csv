@@ -1,0 +1,9 @@
+variant,subset,timestamps,n_recordings,mean_error_ms,median_error_ms,mae_ms,n_error_above_20ms,recordings
+dejitter,all,irregular,9,18.12,21.72,18.12,5,subject_01 subject_02 subject_03 subject_08 subject_09 subject_12 subject_13 subject_18 subject_19
+dejitter,all,regular,12,9.94,2.64,11.42,4,subject_04 subject_05 subject_06 subject_07 subject_10 subject_11 subject_14 subject_15 subject_16 subject_17 subject_20 subject_21
+dejitter,gate_pass,irregular,9,18.12,21.72,18.12,5,subject_01 subject_02 subject_03 subject_08 subject_09 subject_12 subject_13 subject_18 subject_19
+dejitter,gate_pass,regular,9,3.09,2.28,5.08,1,subject_04 subject_05 subject_06 subject_10 subject_15 subject_16 subject_17 subject_20 subject_21
+raw,all,irregular,9,18.86,23.85,18.86,5,subject_01 subject_02 subject_03 subject_08 subject_09 subject_12 subject_13 subject_18 subject_19
+raw,all,regular,12,9.76,2.65,11.25,4,subject_04 subject_05 subject_06 subject_07 subject_10 subject_11 subject_14 subject_15 subject_16 subject_17 subject_20 subject_21
+raw,gate_pass,irregular,8,17.18,20.31,17.18,4,subject_02 subject_03 subject_08 subject_09 subject_12 subject_13 subject_18 subject_19
+raw,gate_pass,regular,9,3.1,2.27,5.09,1,subject_04 subject_05 subject_06 subject_10 subject_15 subject_16 subject_17 subject_20 subject_21

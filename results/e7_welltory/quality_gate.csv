@@ -1,0 +1,11 @@
+variant,duration,n_recordings,n_pass,pass_fraction,failed
+raw,20,21,14,0.6667,subject_01;subject_03;subject_07;subject_11;subject_12;subject_14;subject_19
+raw,30,21,14,0.6667,subject_03;subject_07;subject_10;subject_11;subject_12;subject_14;subject_19
+raw,45,21,16,0.7619,subject_07;subject_11;subject_12;subject_14;subject_19
+raw,60,21,18,0.8571,subject_07;subject_11;subject_14
+raw,full,21,17,0.8095,subject_01;subject_07;subject_11;subject_14
+dejitter,20,21,14,0.6667,subject_01;subject_03;subject_07;subject_11;subject_12;subject_14;subject_19
+dejitter,30,21,13,0.6190,subject_01;subject_03;subject_07;subject_10;subject_11;subject_12;subject_14;subject_19
+dejitter,45,21,16,0.7619,subject_01;subject_07;subject_11;subject_12;subject_14
+dejitter,60,21,17,0.8095,subject_01;subject_07;subject_11;subject_14
+dejitter,full,21,18,0.8571,subject_07;subject_11;subject_14

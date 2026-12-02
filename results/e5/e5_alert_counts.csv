@@ -1,0 +1,6 @@
+dataset,indicator,n_periods,n_alerts
+baigutanova,hr_low_daytime_bpm,441,3
+baigutanova,rmssd_median_ms,441,3
+lifesnaps,resting_hr_bpm,3922,37
+lifesnaps,rmssd_daily_ms,2151,22
+lifesnaps,rmssd_median_ms,2180,19
