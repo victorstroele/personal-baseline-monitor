@@ -1,0 +1,9 @@
+dataset,indicator,unit,n_people,n_periods,icc,icc_ci_low,icc_ci_high,within_cv_median,within_cv_median_ci_low,within_cv_median_ci_high,between_cv,between_cv_ci_low,between_cv_ci_high,relative_mad_median,relative_mad_median_ci_low,relative_mad_median_ci_high,scaled_mad_median,scaled_mad_median_ci_low,scaled_mad_median_ci_high,between_sd_of_medians,between_sd_of_medians_ci_low,between_sd_of_medians_ci_high,ratio_within_scaled_mad_to_between_sd
+lifesnaps,resting_hr_bpm,bpm,66,4389,0.865734,0.808879,0.901971,0.0344219,0.0323379,0.0379088,0.101936,0.0830453,0.118445,0.0231514,0.0213198,0.0262786,2.2589,2.04783,2.67609,6.77055,5.5291,7.84151,0.333636
+lifesnaps,rmssd_daily_ms,ms,39,2424,0.750873,0.596486,0.84645,0.212548,0.190662,0.241672,0.442252,0.34279,0.518397,0.127621,0.116679,0.139711,6.04604,5.32476,8.37521,19.3649,14.1612,23.4888,0.312217
+lifesnaps,rmssd_median_ms,ms,39,2453,0.776404,0.645918,0.861653,0.194969,0.164792,0.2094,0.439375,0.347394,0.509203,0.114113,0.107643,0.129221,6.31032,5.04455,8.393,19.2986,14.4351,23.1968,0.326983
+baigutanova,hr_low_daytime_bpm,bpm,27,630,0.505878,0.28693,0.644839,0.0844407,0.0693636,0.0944168,0.0876401,0.059955,0.111741,0.0488739,0.0422326,0.0616203,5.0262,4.21524,6.34672,5.89303,4.14624,7.49792,0.852907
+baigutanova,rmssd_median_ms,ms,27,630,0.332609,0.170911,0.449744,0.156414,0.119936,0.188791,0.131664,0.0972121,0.155119,0.0829351,0.0619112,0.09669,9.08154,7.12861,11.2064,9.95815,6.82154,12.0726,0.911971
+subject_a,resting_hr_bpm,bpm,1,174,,,,0.162952,,,,,,0.0833333,,,5.9304,,,,,,
+subject_b,resting_hr_bpm,bpm,1,1877,,,,0.063786,,,,,,0.0376068,,,3.26172,,,,,,
+subject_b,rmssd_median_ms,ms,1,693,,,,0.278236,,,,,,0.13728,,,8.46865,,,,,,
