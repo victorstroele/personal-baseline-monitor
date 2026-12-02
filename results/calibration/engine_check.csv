@@ -1,0 +1,7 @@
+window,calibrate,regime_test,prewhiten,phi,n_series,n_periods_compared,point_flag_divergences,first_alarm_divergences
+60,False,False,False,0.0,200,40000,0,0
+60,True,False,False,0.0,200,40000,0,0
+30,False,True,False,0.6,200,11969,0,0
+30,True,True,False,0.84,200,14974,0,0
+30,True,True,True,0.84,200,33429,0,0
+30,True,True,True,0.3,200,39545,0,0

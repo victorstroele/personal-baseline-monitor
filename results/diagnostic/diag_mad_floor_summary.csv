@@ -1,0 +1,17 @@
+dataset,indicator,method,n_people,n_scored,n_floor,frac_floor_pooled,frac_floor_person_mean,frac_floor_person_median,n_people_floor_gt_20pct,floor_mad_median,floor_robust_sd_median,raw_mad_median_in_floor
+lifesnaps,resting_hr_bpm,personal_w30_cusum,66,3787,740,0.1954053340374967,0.2188862760599691,0.13762626262626262,25,0.6640484861425451,0.9845182855549373,0.5177410241719838
+lifesnaps,resting_hr_bpm,personal_w30_cusum_cal_pw,66,3922,362,0.09229984701682815,0.10787301176028682,0.020915032679738564,10,0.6695130747062725,0.9926200845595196,0.5279350544207662
+lifesnaps,rmssd_daily_ms,personal_w30_cusum,39,2121,0,0.0,0.0,0.0,0,,,
+lifesnaps,rmssd_daily_ms,personal_w30_cusum_cal_pw,39,2151,0,0.0,0.0,0.0,0,,,
+lifesnaps,rmssd_median_ms,personal_w30_cusum,39,2146,0,0.0,0.0,0.0,0,,,
+lifesnaps,rmssd_median_ms,personal_w30_cusum_cal_pw,39,2180,0,0.0,0.0,0.0,0,,,
+baigutanova,hr_low_daytime_bpm,personal_w30_cusum,27,434,15,0.03456221198156682,0.06082062454611474,0.0,2,0.625383049309194,0.927192908905811,0.5669963098307079
+baigutanova,hr_low_daytime_bpm,personal_w30_cusum_cal_pw,27,441,8,0.018140589569160998,0.0392156862745098,0.0,1,0.6182464447227587,0.916612178945962,0.5092837691742398
+baigutanova,rmssd_median_ms,personal_w30_cusum,27,435,0,0.0,0.0,0.0,0,,,
+baigutanova,rmssd_median_ms,personal_w30_cusum_cal_pw,27,441,0,0.0,0.0,0.0,0,,,
+subject_a,resting_hr_bpm,personal_w30_cusum,1,163,0,0.0,0.0,0.0,0,,,
+subject_a,resting_hr_bpm,personal_w30_cusum_cal_pw,1,167,0,0.0,0.0,0.0,0,,,
+subject_b,resting_hr_bpm,personal_w30_cusum,1,1849,8,0.004326663061114116,0.004326663061114116,0.004326663061114116,0,0.59175,0.87732855,0.4250000000000007
+subject_b,resting_hr_bpm,personal_w30_cusum_cal_pw,1,1864,2,0.001072961373390558,0.001072961373390558,0.001072961373390558,0,0.6312500000000001,0.9358912500000001,0.4499999999999993
+subject_b,rmssd_median_ms,personal_w30_cusum,1,681,0,0.0,0.0,0.0,0,,,
+subject_b,rmssd_median_ms,personal_w30_cusum_cal_pw,1,684,0,0.0,0.0,0.0,0,,,

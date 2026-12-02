@@ -1,0 +1,9 @@
+dataset,indicator,n_people,total_valid_periods,median_valid_periods,q1_valid_periods,q3_valid_periods,max_valid_periods,median_longest_gap_days,first_date,last_date,n_people_ge_14,n_people_ge_30,n_people_ge_60
+lifesnaps,resting_hr_bpm,71,4422,64,42.5,74.5,238,2,2021-05-24,2022-01-22,66,60,45
+lifesnaps,rmssd_daily_ms,43,2445,58,43,64.5,206,2,2021-05-24,2022-01-22,39,36,20
+lifesnaps,rmssd_median_ms,43,2474,58,43,65.5,208,2,2021-05-24,2022-01-21,39,36,20
+baigutanova,hr_low_daytime_bpm,48,761,16,7,24,31,3,2021-03-04,2021-04-07,27,3,0
+baigutanova,rmssd_median_ms,48,761,16,7,24,31,3,2021-03-04,2021-04-07,27,3,0
+subject_a,resting_hr_bpm,1,174,174,174,174,174,142,2022-06-02,2023-05-31,1,1,1
+subject_b,resting_hr_bpm,1,1877,1877,1877,1877,1877,385,2020-03-09,2026-12-02,1,1,1
+subject_b,rmssd_median_ms,1,693,693,693,693,693,4,2024-12-23,2026-12-02,1,1,1
