@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "personal-baseline-monitor"
+version = "1.0.0"
+description = "Personal-baseline deviation detector with history-size threshold calibration, data loaders and smartphone-camera PPG pipeline"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+  { name = "Luiz Gustavo Ferreira Nazareth" },
+  { name = "Rubia Danielle Viol" },
+  { name = "Victor Ströele", email = "victor.stroele@ufjf.br" },
+  { name = "Regina Braga" },
+  { name = "José Maria Nazar David" },
+]
+requires-python = ">=3.9"
+dependencies = ["numpy>=2.1", "pandas>=2.2", "scipy>=1.14", "matplotlib>=3.9"]
+
+[project.optional-dependencies]
+butppg = ["wfdb>=4.1"]
+test = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+pbdetect = ["tau_calibration.json", "README.md"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

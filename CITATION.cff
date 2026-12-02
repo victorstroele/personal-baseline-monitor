@@ -1,0 +1,64 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "personal-baseline-monitor: code, calibration table and results of 'What Can a Personal Baseline Detect?'"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/victorstroele/personal-baseline-monitor"
+abstract: "Personal-baseline deviation detector for one value per day or night, with a threshold calibrated by history size and an AR(1) variant of the regime test, data loaders for LifeSnaps, Baigutanova et al. 2025 and two long-term individual series, a smartphone-camera PPG pipeline, the experiment scripts and the result files of the article."
+keywords:
+  - personal baseline
+  - self-monitoring
+  - wearables
+  - heart rate variability
+  - resting heart rate
+  - smartphone photoplethysmography
+  - CUSUM
+authors:
+  - family-names: Nazareth
+    given-names: Luiz Gustavo Ferreira
+    affiliation: Universidade Federal de Juiz de Fora
+  - family-names: Viol
+    given-names: Rubia Danielle
+    affiliation: Universidade Federal de Juiz de Fora
+  - family-names: Ströele
+    given-names: Victor
+    affiliation: Universidade Federal de Juiz de Fora
+    email: victor.stroele@ufjf.br
+    orcid: "https://orcid.org/0000-0001-6296-8605"
+  - family-names: Braga
+    given-names: Regina
+    affiliation: Universidade Federal de Juiz de Fora
+    orcid: "https://orcid.org/0000-0002-4888-0778"
+  - family-names: David
+    given-names: José Maria Nazar
+    affiliation: Universidade Federal de Juiz de Fora
+    orcid: "https://orcid.org/0000-0002-3378-015X"
+references:
+  - type: data
+    title: "Daily resting heart rate and nocturnal RMSSD of one adult over 6.7 years (smartwatch, free-living)"
+    authors:
+      - family-names: Ströele
+        given-names: Victor
+    doi: 10.5281/zenodo.24760005
+    url: "https://doi.org/10.5281/zenodo.24760005"
+preferred-citation:
+  type: article
+  title: "What Can a Personal Baseline Detect? Calibrating Self-Monitoring on Daily Wearable Data and Smartphone-Camera Captures"
+  journal: "Applied Sciences"
+  year: 2026
+  notes: "Submitted"
+  authors:
+    - family-names: Nazareth
+      given-names: Luiz Gustavo Ferreira
+    - family-names: Viol
+      given-names: Rubia Danielle
+    - family-names: Ströele
+      given-names: Victor
+      orcid: "https://orcid.org/0000-0001-6296-8605"
+    - family-names: Braga
+      given-names: Regina
+      orcid: "https://orcid.org/0000-0002-4888-0778"
+    - family-names: David
+      given-names: José Maria Nazar
+      orcid: "https://orcid.org/0000-0002-3378-015X"
